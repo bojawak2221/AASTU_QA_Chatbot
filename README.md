@@ -1,65 +1,105 @@
 # AASTU Bilingual Student Services Chatbot
 
-## Project Title
-**A Retrieval-Based Question Answering Bot for AASTU Student Services Using TF-IDF and Cosine Similarity**
+## 1. Project Title
 
-## 1. Introduction
-This project develops a bilingual retrieval-based question-answering chatbot for Addis Ababa Science and Technology University (AASTU) student services.
-The chatbot supports:
+**A Retrieval-Based Question Answering Chatbot for AASTU Student Services Using TF-IDF and Cosine Similarity**
+
+## 2. Introduction
+
+This project develops a bilingual AI-based question-answering chatbot for Addis Ababa Science and Technology University (AASTU) student services.
+
+The chatbot supports exactly three languages:
+
 - English
 - Afaan Oromoo
+- Amharic
 
-It retrieves answers from a manually prepared prototype FAQ dataset using TF-IDF and cosine similarity.
+It uses a retrieval-based approach with TF-IDF vectorization and cosine similarity to identify relevant questions and retrieve corresponding answers from an FAQ dataset.
 
-This is an academic prototype, not an official AASTU chatbot.
+This project is an academic prototype and is not an official AASTU chatbot.
 
-## 2. Objectives
-- Develop a bilingual FAQ chatbot.
+## 3. Objectives
+
+- Develop a bilingual student services chatbot.
+- Support English Afaan Oromoo and Amharic.
 - Apply TF-IDF for text representation.
 - Use cosine similarity for question matching.
-- Evaluate retrieval performance.
-- Examine language fairness, privacy, and reliability.
+- Provide relevant answers to student questions.
+- Evaluate chatbot retrieval performance.
+- Examine fairness, privacy, and reliability.
 
-## 3. Technologies
-- Python 3.12
-- Pandas and NumPy
+## 4. Technologies
+
+- Python
+- Pandas
+- NumPy
 - Scikit-learn
 - Streamlit
-- Matplotlib
 - TF-IDF
 - Cosine Similarity
 
-## 4. Project Structure
+## 5. Supported Languages
+
+| Language | Support |
+|---|---|
+| English | Yes |
+| Afaan Oromoo | Yes |
+| Amharic | Yes |
+
+The chatbot is designed for English Afaan Oromoo and Amharic only.
+
+## 6. Project Structure
+
 ```text
 AASTU_QA_Chatbot/
 ├── app.py
 ├── chatbot.py
 ├── faq_dataset.csv
+├── faq_dataset_original.csv
+├── chatbot_dataset.csv
 ├── test_queries.csv
 ├── evaluate.py
+├── evaluate_chatbot.py
 ├── improve_dataset.py
+├── generate_augmented_dataset.py
 ├── ethical_audit.py
 ├── AASTU_Chatbot_Experiment.ipynb
-├── notebook_evaluation_results.csv
 ├── evaluation_results.csv
 ├── evaluation_results_improved.csv
 ├── ethical_audit_results.csv
+├── aastu_logo.png
+├── presentation/
+├── reports/
 ├── requirements.txt
 └── README.md
 ```
 
-## 5. Installation
-Install the required packages:
+## 7. Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/bojawak2221/AASTU_QA_Chatbot.git
+```
+
+Open the project directory:
+
+```bash
+cd AASTU_QA_Chatbot
+```
+
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## 6. Run the Application
+## 8. Run the Application
+
 Start the Streamlit application:
 
 ```bash
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
 Open the application in your browser:
@@ -68,72 +108,89 @@ Open the application in your browser:
 http://localhost:8501
 ```
 
-## 7. Methodology
-The system follows these steps:
+## 9. Methodology
+
+The chatbot follows these steps:
+
 1. FAQ dataset preparation.
-2. Data cleaning and duplicate removal.
-3. Language-specific question processing.
-4. TF-IDF text representation.
+2. Text preprocessing.
+3. Language-specific question matching.
+4. TF-IDF feature extraction.
 5. Cosine similarity calculation.
 6. Best-match FAQ retrieval.
-7. Similarity threshold and fallback response.
+7. Similarity threshold checking.
+8. Fallback response when no suitable answer is found.
 
-## 8. Experiment and Evaluation
-The experiment notebook documents:
-- Dataset inspection and cleaning.
+## 10. Experiment and Evaluation
+
+The project includes experimental files for:
+
+- Dataset inspection and preprocessing.
 - TF-IDF feature extraction.
 - Cosine similarity computation.
-- English and Afaan Oromoo chatbot tests.
-- Similarity-score visualization.
+- English chatbot testing.
+- Afaan Oromoo chatbot testing.
+- Retrieval performance evaluation.
 
-The expanded FAQ dataset contains 2,263 synthetic question records: 1,395 English and 868 Afaan Oromoo. The records are generated as wording variations of 73 seed FAQ entries. They increase paraphrase coverage but do not represent 2,263 independently verified university facts. Four manually selected test questions were used in the notebook experiment.
+The expanded FAQ dataset contains synthetic question variations. These variations increase question-matching coverage but do not represent independently verified university facts.
 
-The average similarity score was 0.788. This is a similarity measure, not classification accuracy. The small test set is preliminary and does not establish general chatbot accuracy.
+Similarity scores measure textual similarity and should not be interpreted as overall chatbot accuracy.
 
-## 9. Ethical Audit
+## 11. Ethical Audit
 
 ### Language Fairness
-The system supports English and Afaan Oromoo. Further testing with independent questions and language-specific examples is needed to evaluate fairness.
+
+The chatbot supports English and Afaan Oromoo. Further independent testing is required to assess performance across both languages.
 
 ### Privacy
-The prototype is designed not to request student passwords or unnecessary personal information.
+
+The prototype does not require student passwords or unnecessary personal information.
 
 ### Reliability
-The chatbot uses a fallback response when it cannot find a sufficiently similar question. Important university information should be verified through official channels.
+
+The chatbot provides fallback responses when it cannot identify a sufficiently similar question. Important university information should be verified through official AASTU channels.
 
 ### Data Provenance
-The FAQ records are synthetic prototype data and are not verified official AASTU answers.
 
-## 10. Limitations
-- Limited FAQ dataset.
-- Limited paraphrase coverage.
-- No connection to official university databases.
+The FAQ dataset is prepared for academic and experimental purposes. It is not an official university database.
+
+## 12. Limitations
+
+- Limited FAQ coverage.
 - Limited Afaan Oromoo spelling and dialect coverage.
-- Small preliminary evaluation set.
+- No connection to official AASTU databases.
+- Some answers require verification.
+- Synthetic questions may not represent all real student questions.
 
-## 11. Future Improvements
-- Expand and validate the bilingual FAQ dataset.
-- Collect verified university information with permission.
-- Increase independent evaluation queries.
-- Improve Afaan Oromoo spelling and dialect coverage.
-- Add administrator tools for FAQ management.
-- Conduct usability and reliability testing.
+## 13. Future Improvements
 
-## 12. Conclusion
-This project demonstrates a bilingual retrieval-based student services chatbot using TF-IDF and cosine similarity. The experiment illustrates how questions in English and Afaan Oromoo can be matched with FAQ entries.
+- Expand and validate the English , Afaan Oromoo and Amharic datasets.
+- Improve Afaan Oromoo language processing.
+- Add more independently tested student questions.
+- Connect the chatbot to verified university information.
+- Develop FAQ administration tools.
+- Improve chatbot usability and retrieval performance.
 
-The prototype provides a foundation for further research and development of bilingual university support systems.
+## 14. Conclusion
 
-## 13. Academic Disclaimer
-This system is developed for educational and research purposes only. It is not an official AASTU service. Users should verify important information through official university channels.
-## 14. GitHub Repository
+This project demonstrates a bilingual retrieval-based question-answering chatbot for AASTU student services.
 
-The complete project source code, dataset, experiment notebook, and evaluation files are available here:
+Using TF-IDF and cosine similarity, the system retrieves relevant answers in English , Afaan Oromoo and Amharic.
 
-**GitHub:** https://github.com/bojawak2221/AASTU-Bilingual-Student-Chatbot
+The prototype provides a foundation for further research and development of multilingual university support systems.
 
-## 15. Data Source
+## 15. Academic Disclaimer
 
-**Data Source Type: Synthetic Dataset**
+This chatbot is developed for educational and research purposes only. It is not an official AASTU service. Users should verify important information through official university channels.
 
-The FAQ dataset was created for academic and experimental purposes. It contains illustrative questions and answers in English and Afaan Oromoo. The dataset is not collected from an official AASTU database or verified university records. Therefore, chatbot responses should not be treated as official university information.\n## 16. Expanded Dataset\n\nThe expanded dataset is generated from the original prototype FAQs using `generate_augmented_dataset.py`. Run `python generate_augmented_dataset.py` to rebuild `faq_dataset.csv` and `chatbot_dataset.csv`. All records are marked synthetic. Confirm current procedures, dates, office names, and policies with official AASTU sources before relying on them.\n
+## 16. GitHub Repository
+
+**Repository:** https://github.com/bojawak2221/AASTU_QA_Chatbot
+
+The repository contains the source code, FAQ datasets, experiment notebook, evaluation files, presentation, and project report.
+
+## 17. Data Source
+
+**Data Source Type:** Synthetic Dataset
+
+The FAQ records are created for academic and experimental purposes. They are illustrative and should not be considered verified official AASTU information.

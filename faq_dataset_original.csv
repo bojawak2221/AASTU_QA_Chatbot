@@ -1,0 +1,74 @@
+﻿id,language,category,question,answer,provenance
+1,English,Registration,How can I register for a semester?,Contact the official AASTU academic office for the current registration procedure.,Synthetic - expanded paraphrase of existing prototype FAQ
+2,English,Registration,What documents are needed for registration?,Check the latest official registration notice for required documents.,Synthetic - expanded paraphrase of existing prototype FAQ
+3,English,Registration,When does semester registration start?,Check the official academic calendar for registration dates.,Synthetic - expanded paraphrase of existing prototype FAQ
+4,English,Registration,Can I register after the deadline?,Ask the academic office about late registration rules.,Synthetic - expanded paraphrase of existing prototype FAQ
+5,English,Registration,How can I correct my registration information?,Contact the academic office to correct registration information.,Synthetic - expanded paraphrase of existing prototype FAQ
+6,English,Examination,Where can I find exam schedules?,Check official department or university examination announcements.,Synthetic - expanded paraphrase of existing prototype FAQ
+7,English,Examination,What should I bring to an examination?,Follow the examination notice and bring required student identification.,Synthetic - expanded paraphrase of existing prototype FAQ
+8,English,Examination,What happens if I miss an exam?,Contact your department and ask about examination rules.,Synthetic - expanded paraphrase of existing prototype FAQ
+9,English,Examination,How can I check my exam results?,Ask your department or use the official student result system.,Synthetic - expanded paraphrase of existing prototype FAQ
+10,English,Examination,How can I report an exam timetable problem?,Contact your department or examination office.,Synthetic - expanded paraphrase of existing prototype FAQ
+11,English,Dormitory,How can I apply for a dormitory?,Ask student affairs about the current dormitory application process.,Synthetic - expanded paraphrase of existing prototype FAQ
+12,English,Dormitory,Who manages student dormitories?,Contact student affairs for dormitory management information.,Synthetic - expanded paraphrase of existing prototype FAQ
+13,English,Dormitory,What are dormitory rules?,Follow the current official university dormitory regulations.,Synthetic - expanded paraphrase of existing prototype FAQ
+14,English,Dormitory,How can I report a dormitory problem?,Report the issue to the dormitory supervisor or student affairs.,Synthetic - expanded paraphrase of existing prototype FAQ
+15,English,Dormitory,Can I change my dormitory room?,Ask the dormitory office about room change procedures.,Synthetic - expanded paraphrase of existing prototype FAQ
+16,English,Library,Where is the university library?,Check the official campus map or university information desk.,Synthetic - expanded paraphrase of existing prototype FAQ
+17,English,Library,How can I borrow a library book?,Ask library staff about borrowing procedures.,Synthetic - expanded paraphrase of existing prototype FAQ
+18,English,Library,What is the process for checking out a book?,Ask library staff about borrowing procedures.,Synthetic - expanded paraphrase of existing prototype FAQ
+19,English,Library,How do I take a book from the library?,Ask library staff about borrowing procedures.,Synthetic - expanded paraphrase of existing prototype FAQ
+20,English,Library,How can I check out a library book?,Ask library staff about borrowing procedures.,Synthetic - expanded paraphrase of existing prototype FAQ
+21,English,Library,Can I renew a borrowed book?,Contact library staff to confirm renewal rules.,Synthetic - expanded paraphrase of existing prototype FAQ
+22,English,Library,Can I extend the time for keeping a book?,Contact library staff to confirm renewal rules.,Synthetic - expanded paraphrase of existing prototype FAQ
+23,English,Library,How do I extend my library book loan?,Contact library staff to confirm renewal rules.,Synthetic - expanded paraphrase of existing prototype FAQ
+24,English,Library,Can I keep a borrowed book for longer?,Contact library staff to confirm renewal rules.,Synthetic - expanded paraphrase of existing prototype FAQ
+25,English,Library,What should I do if I lose a library book?,Report the loss to library staff and follow library policy.,Synthetic - expanded paraphrase of existing prototype FAQ
+26,English,Library,What happens if a library book is missing?,Report the loss to library staff and follow library policy.,Synthetic - expanded paraphrase of existing prototype FAQ
+27,English,Library,What should I do if I cannot find a borrowed book?,Report the loss to library staff and follow library policy.,Synthetic - expanded paraphrase of existing prototype FAQ
+28,English,Library,Does the library provide digital resources?,Ask the library about electronic books and journals.,Synthetic - expanded paraphrase of existing prototype FAQ
+29,English,Library,Are online books and journals available?,Ask the library about electronic books and journals.,Synthetic - expanded paraphrase of existing prototype FAQ
+30,English,Library,Can I access electronic books in the library?,Ask the library about electronic books and journals.,Synthetic - expanded paraphrase of existing prototype FAQ
+31,English,Library,Does the library have e-books?,Ask the library about electronic books and journals.,Synthetic - expanded paraphrase of existing prototype FAQ
+32,English,Student ID,How can I get a student ID card?,Contact the student service office for the current ID procedure.,Synthetic - expanded paraphrase of existing prototype FAQ
+33,English,Student ID,What should I do if I lose my student ID?,Report the loss and ask the responsible office about replacement.,Synthetic - expanded paraphrase of existing prototype FAQ
+34,English,Student ID,Can I replace a damaged student ID?,Ask the student service office about replacement procedures.,Synthetic - expanded paraphrase of existing prototype FAQ
+35,English,Student ID,How can I replace my broken ID card?,Ask the student service office about replacement procedures.,Synthetic - expanded paraphrase of existing prototype FAQ
+36,English,Student ID,What should I do if my student ID is damaged?,Ask the student service office about replacement procedures.,Synthetic - expanded paraphrase of existing prototype FAQ
+37,English,Student ID,Why is my student ID important?,A student ID can identify you when accessing approved university services.,Synthetic - expanded paraphrase of existing prototype FAQ
+38,English,Student ID,What is the purpose of having a student ID?,A student ID can identify you when accessing approved university services.,Synthetic - expanded paraphrase of existing prototype FAQ
+39,English,Student ID,Why do students need an identification card?,A student ID can identify you when accessing approved university services.,Synthetic - expanded paraphrase of existing prototype FAQ
+40,English,Student ID,How can I correct my name on my student ID?,Contact the student records office about name correction procedures.,Synthetic - expanded paraphrase of existing prototype FAQ
+41,English,Academic Support,How can I contact my department?,Use official university channels to find department contact information.,Synthetic - expanded paraphrase of existing prototype FAQ
+42,English,Academic Support,Where can I get academic advising?,Ask your department about academic advising services.,Synthetic - expanded paraphrase of existing prototype FAQ
+43,English,Academic Support,How can I request an academic transcript?,Contact the academic records office for transcript requirements.,Synthetic - expanded paraphrase of existing prototype FAQ
+44,English,Academic Support,How can I change my department?,Ask the academic office about department change procedures.,Synthetic - expanded paraphrase of existing prototype FAQ
+45,English,Academic Support,Where can I find university announcements?,Check official university communication channels and notice boards.,Synthetic - expanded paraphrase of existing prototype FAQ
+46,Afaan Oromoo,Registration,Akkamittan semesterii galmeeffadha?,Adeemsa galmee yeroo ammaa waajjira barnootaa AASTU irraa mirkaneeffadhu.,Synthetic - expanded paraphrase of existing prototype FAQ
+47,Afaan Oromoo,Registration,Galmee irratti sanadoonni maal barbaachisu?,Sanadoota barbaachisan beeksisa galmee yunivarsiitichaa irraa ilaali.,Synthetic - expanded paraphrase of existing prototype FAQ
+48,Afaan Oromoo,Registration,Galmaa'uuf waraqaan ragaa kamtu na barbaachisa?,Sanadoota barbaachisan beeksisa galmee yunivarsiitichaa irraa ilaali.,Synthetic - expanded paraphrase of existing prototype FAQ
+49,Afaan Oromoo,Registration,Galmee semesterii keessatti sanadoota akkamii dhiyeessuu qaba?,Sanadoota barbaachisan beeksisa galmee yunivarsiitichaa irraa ilaali.,Synthetic - expanded paraphrase of existing prototype FAQ
+50,Afaan Oromoo,Registration,Galmeen semesterii yoom jalqaba?,Guyyaa galmee kalandarii barnootaa AASTU irraa ilaali.,Synthetic - expanded paraphrase of existing prototype FAQ
+51,Afaan Oromoo,Registration,Barattoonni yeroo kamitti galmaa'uu jalqabu?,Guyyaa galmee kalandarii barnootaa AASTU irraa ilaali.,Synthetic - expanded paraphrase of existing prototype FAQ
+52,Afaan Oromoo,Registration,Guyyaan galmee semesterii yoom ta'a?,Guyyaa galmee kalandarii barnootaa AASTU irraa ilaali.,Synthetic - expanded paraphrase of existing prototype FAQ
+53,Afaan Oromoo,Registration,Guyyaa galmee erga darbee booda galmaa'uun ni danda'amaa?,Seera galmee yeroo isaa darbe waajjira barnootaa gaafadhu.,Synthetic - expanded paraphrase of existing prototype FAQ
+54,Afaan Oromoo,Registration,Odeeffannoo galmee koo akkamittan sirreessadha?,Odeeffannoo galmee sirreessuuf waajjira barnootaa qunnami.,Synthetic - expanded paraphrase of existing prototype FAQ
+55,Afaan Oromoo,Examination,Sagantaa qormaataa eessaa argadha?,Beeksisa qormaataa department kee irraa ilaali.,Synthetic - expanded paraphrase of existing prototype FAQ
+56,Afaan Oromoo,Examination,Beellama qormaataa koo akkamittan beeka?,Beeksisa qormaataa department kee irraa ilaali.,Synthetic - expanded paraphrase of existing prototype FAQ
+57,Afaan Oromoo,Examination,Yeroo qormaata koo akkamittan ilaala?,Beeksisa qormaataa department kee irraa ilaali.,Synthetic - expanded paraphrase of existing prototype FAQ
+58,Afaan Oromoo,Examination,Qormaataaf maal qabachuun qaba?,Qajeelfama qormaataa hordofi fi kaardii barataa qabadhu.,Synthetic - expanded paraphrase of existing prototype FAQ
+59,Afaan Oromoo,Examination,Qormaata yoo hafee maal godha?,Department kee qunnamii seera qormaataa gaafadhu.,Synthetic - expanded paraphrase of existing prototype FAQ
+60,Afaan Oromoo,Examination,Bu'aa qormaataa koo akkamittan ilaala?,Department kee gaafadhu ykn sirna bu'aa barattootaa fayyadami.,Synthetic - expanded paraphrase of existing prototype FAQ
+61,Afaan Oromoo,Examination,Rakkoo sagantaa qormaataa akkamittan gabaasa?,Department kee ykn waajjira qormaataa qunnami.,Synthetic - expanded paraphrase of existing prototype FAQ
+62,Afaan Oromoo,Examination,Dogoggora sagantaa qormaataa eenyutti hima?,Department kee ykn waajjira qormaataa qunnami.,Synthetic - expanded paraphrase of existing prototype FAQ
+63,Afaan Oromoo,Examination,Yoo sagantaa qormaataa koo irratti rakkoon jiraate maal godha?,Department kee ykn waajjira qormaataa qunnami.,Synthetic - expanded paraphrase of existing prototype FAQ
+64,Afaan Oromoo,Dormitory,Hostelaaf akkamittan iyyadha?,Adeemsa iyyannoo hostelii waajjira dhimma barattootaa gaafadhu.,Synthetic - expanded paraphrase of existing prototype FAQ
+65,Afaan Oromoo,Dormitory,Hostela barattootaa eenyutu bulcha?,Waajjira dhimma barattootaa irraa odeeffannoo gaafadhu.,Synthetic - expanded paraphrase of existing prototype FAQ
+66,Afaan Oromoo,Dormitory,Seerri hostelii maal fa'a?,Seera hostelii yunivarsiitichaa isa yeroo ammaa hordofi.,Synthetic - expanded paraphrase of existing prototype FAQ
+67,Afaan Oromoo,Dormitory,Rakkoo hostelii yoo qabaadhe eenyu qunnama?,Itti gaafatamaa hostelii beeksisi.,Synthetic - expanded paraphrase of existing prototype FAQ
+68,Afaan Oromoo,Dormitory,Roomii hostelii jijjiiruun ni danda'amaa?,Adeemsa jijjiirraa roomii waajjira hostelii irraa gaafadhu.,Synthetic - expanded paraphrase of existing prototype FAQ
+69,Afaan Oromoo,Library,Mana kitaabaa yunivarsiitichaa eessa jira?,Bakka mana kitaabaa kaartaa campus irraa mirkaneeffadhu.,Synthetic - expanded paraphrase of existing prototype FAQ
+70,Afaan Oromoo,Library,Kitaaba mana kitaabaa akkamittan liqeeffadha?,Adeemsa liqeeffannaa hojjettoota mana kitaabaa gaafadhu.,Synthetic - expanded paraphrase of existing prototype FAQ
+71,Afaan Oromoo,Library,Kitaaba liqeeffadhe dheeressuun ni danda'amaa?,Seera dheeressuu yeroo liqeeffannaa hojjettoota mana kitaabaa gaafadhu.,Synthetic - expanded paraphrase of existing prototype FAQ
+72,Afaan Oromoo,Student ID,Kaaridii barataa akkamittan argadha?,Adeemsa kaardii barataa waajjira tajaajila barattootaa gaafadhu.,Synthetic - expanded paraphrase of existing prototype FAQ
+73,Afaan Oromoo,Academic Support,Gargaarsa barnootaa eessaa argadha?,Gorsa barnootaaf department kee ykn gorsaa barnootaa qunnami.,Synthetic - expanded paraphrase of existing prototype FAQ

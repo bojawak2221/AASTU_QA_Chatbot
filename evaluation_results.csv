@@ -1,0 +1,45 @@
+<<<<<<< HEAD
+language,expected_id,predicted_id,similarity,correct
+English,16,16,0.259,True
+English,17,16,0.44,False
+English,18,17,0.233,False
+English,19,8,0.519,False
+English,20,13,0.37,False
+English,21,21,0.27,True
+English,22,22,0.552,True
+English,23,21,0.519,False
+English,24,16,0.434,False
+English,25,25,0.516,True
+Afaan Oromoo,31,31,0.332,True
+Afaan Oromoo,32,34,0.244,False
+Afaan Oromoo,33,34,0.244,False
+Afaan Oromoo,34,38,0.282,False
+Afaan Oromoo,35,35,0.544,True
+Afaan Oromoo,36,39,0.608,False
+Afaan Oromoo,37,37,0.277,True
+Afaan Oromoo,38,38,0.648,True
+Afaan Oromoo,39,39,0.598,True
+Afaan Oromoo,40,36,0.501,False
+=======
+language,expected_id,predicted_id,similarity,correct
+English,16,16,0.259,True
+English,17,16,0.44,False
+English,18,17,0.233,False
+English,19,8,0.519,False
+English,20,13,0.37,False
+English,21,21,0.27,True
+English,22,22,0.552,True
+English,23,21,0.519,False
+English,24,16,0.434,False
+English,25,25,0.516,True
+Afaan Oromoo,31,31,0.332,True
+Afaan Oromoo,32,34,0.244,False
+Afaan Oromoo,33,34,0.244,False
+Afaan Oromoo,34,38,0.282,False
+Afaan Oromoo,35,35,0.544,True
+Afaan Oromoo,36,39,0.608,False
+Afaan Oromoo,37,37,0.277,True
+Afaan Oromoo,38,38,0.648,True
+Afaan Oromoo,39,39,0.598,True
+Afaan Oromoo,40,36,0.501,False
+>>>>>>> 3b09ed5d16ddb7fa368e9954367556d94a12ee03

@@ -1,0 +1,41 @@
+language,expected_id,predicted_id,similarity,correct
+English,16,17,0.362,False
+English,17,17,0.677,True
+English,18,18,0.666,True
+English,19,19,0.681,True
+English,20,20,0.561,True
+English,21,24,0.329,False
+English,22,22,0.506,True
+English,23,23,0.663,True
+English,24,24,0.646,True
+English,25,25,0.508,True
+Afaan Oromoo,31,31,0.461,True
+Afaan Oromoo,32,32,0.634,True
+Afaan Oromoo,33,33,0.638,True
+Afaan Oromoo,34,34,0.323,True
+Afaan Oromoo,35,35,0.563,True
+Afaan Oromoo,36,36,0.72,True
+Afaan Oromoo,37,37,0.331,True
+Afaan Oromoo,38,38,0.616,True
+Afaan Oromoo,39,39,0.582,True
+Afaan Oromoo,40,40,0.551,True
+English,16,17,0.362,False
+English,17,17,0.677,True
+English,18,18,0.666,True
+English,19,19,0.681,True
+English,20,20,0.561,True
+English,21,24,0.329,False
+English,22,22,0.506,True
+English,23,23,0.663,True
+English,24,24,0.646,True
+English,25,25,0.508,True
+Afaan Oromoo,31,31,0.461,True
+Afaan Oromoo,32,32,0.634,True
+Afaan Oromoo,33,33,0.638,True
+Afaan Oromoo,34,34,0.323,True
+Afaan Oromoo,35,35,0.563,True
+Afaan Oromoo,36,36,0.72,True
+Afaan Oromoo,37,37,0.331,True
+Afaan Oromoo,38,38,0.616,True
+Afaan Oromoo,39,39,0.582,True
+Afaan Oromoo,40,40,0.551,True

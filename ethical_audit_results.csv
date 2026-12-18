@@ -1,0 +1,13 @@
+<<<<<<< HEAD
+audit_area,status
+Language fairness,Measured
+Privacy,Prototype design review
+Safety,Prototype design review
+Data provenance,Synthetic data documented
+=======
+audit_area,status
+Language fairness,Measured
+Privacy,Prototype design review
+Safety,Prototype design review
+Data provenance,Synthetic data documented
+>>>>>>> 3b09ed5d16ddb7fa368e9954367556d94a12ee03

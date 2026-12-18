@@ -1,0 +1,6 @@
+Ethical Issue,Risk,Mitigation
+Privacy,Student personal information may be exposed.,Do not collect unnecessary personal data.
+Language Bias,English may receive better support than Afaan Oromoo.,Improve and balance both language datasets.
+Fairness,Some students may receive inaccurate answers.,Test both languages independently.
+Transparency,Users may not know how the chatbot works.,Explain that the system uses TF-IDF and Cosine Similarity.
+Incorrect Answers,The chatbot may provide incorrect information.,Provide a fallback and official university contact.

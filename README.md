@@ -1,4 +1,4 @@
-# AASTU Bilingual Student Services Chatbot
+# AASTU Multilingual Student Chatbot
 
 ## 1. Project Title
 
@@ -6,7 +6,7 @@
 
 ## 2. Introduction
 
-This project develops a bilingual AI-based question-answering chatbot for Addis Ababa Science and Technology University (AASTU) student services.
+This project develops  AASTU Multilingual Student Chatbot AI-based question-answering chatbot for Addis Ababa Science and Technology University (AASTU) student services.
 
 The chatbot supports exactly three languages:
 
@@ -20,7 +20,7 @@ This project is an academic prototype and is not an official AASTU chatbot.
 
 ## 3. Objectives
 
-- Develop a bilingual student services chatbot.
+- Develop AASTU Multilingual Student Chatbot student services chatbot.
 - Support English Afaan Oromoo and Amharic.
 - Apply TF-IDF for text representation.
 - Use cosine similarity for question matching.
@@ -140,7 +140,7 @@ Similarity scores measure textual similarity and should not be interpreted as ov
 
 ### Language Fairness
 
-The chatbot supports English and Afaan Oromoo. Further independent testing is required to assess performance across both languages.
+The chatbot supports English , Afaan Oromoo and Amharic. Further independent testing is required to assess performance across both languages.
 
 ### Privacy
 
@@ -173,7 +173,7 @@ The FAQ dataset is prepared for academic and experimental purposes. It is not an
 
 ## 14. Conclusion
 
-This project demonstrates a bilingual retrieval-based question-answering chatbot for AASTU student services.
+This project demonstrates a AASTU Multilingual Student Chatbot retrieval-based question-answering chatbot for AASTU student services.
 
 Using TF-IDF and cosine similarity, the system retrieves relevant answers in English , Afaan Oromoo and Amharic.
 
